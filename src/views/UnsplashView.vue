@@ -89,7 +89,7 @@ export default {
 
     const SearchSplashes = (e) => {
       fetch(
-        `https://api.unsplash.com/search/photos?client_id=REMOVED_EXPOSED_KEY&query=${search.value}`
+        `https://api.unsplash.com/search/photos?client_id=${process.env.VUE_APP_UNSPLASH_ACCESS_KEY || ""}&query=${search.value}`
       )
         .then((response) => response.json())
         .then((result) => {
@@ -104,7 +104,7 @@ export default {
 
     const RandomSplashes = () => {
       fetch(
-        "https://api.unsplash.com/photos/random?client_id=REMOVED_EXPOSED_KEY&count=10"
+        `https://api.unsplash.com/photos/random?client_id=${process.env.VUE_APP_UNSPLASH_ACCESS_KEY || ""}&count=10`
       )
         .then((response) => response.json())
         .then((result) => (randoms.value = result))
