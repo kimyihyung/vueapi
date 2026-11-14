@@ -3,10 +3,10 @@
     <HeaderCont />
     <TitleCont name1="Youtube" name2="Api" />
 
-    <section className="youtube__list">
-      <div className="container">
-        <div className="youtube__box">
-          <ul className="youtube__random">
+    <section class="youtube__list">
+      <div class="container">
+        <div class="youtube__box">
+          <ul class="youtube__random">
             <Swiper
               :effect="'coverflow'"
               :grabCursor="true"
@@ -26,7 +26,7 @@
               }"
               :pagination="true"
               :modules="modules"
-              className="mySwiper"
+              class="mySwiper"
             >
               <swiper-slide v-for="slider in sliders" :key="slider.id">
                 <li>
@@ -37,7 +37,7 @@
                       :src="slider.snippet.thumbnails.medium.url"
                       :alt="slider.snippet.description"
                     />
-                    <div className="youtubeTitle">
+                    <div class="youtubeTitle">
                       {{ slider.snippet.title }}
                     </div>
                   </a>
@@ -50,8 +50,8 @@
     </section>
     <!-- slider -->
 
-    <div className="youtube__search">
-      <div className="container">
+    <div class="youtube__search">
+      <div class="container">
         <h2>검색하기</h2>
         <form @submit.prevent="SearchVideos()">
           <input
@@ -66,9 +66,9 @@
     </div>
     <!-- search -->
 
-    <section className="cont__youtube">
-      <div className="container">
-        <div className="youtube__inner">
+    <section class="cont__youtube">
+      <div class="container">
+        <div class="youtube__inner">
           <ul>
             <li v-for="video in videos" :key="video.id">
               <a :href="`https://www.youtube.com/watch?v=${video.id.videoId}`">
@@ -76,7 +76,7 @@
                   :src="video.snippet.thumbnails.medium.url"
                   :alt="video.snippet.description"
                 />
-                <div className="youtubeTitle">{{ video.snippet.title }}</div>
+                <div class="youtubeTitle">{{ video.snippet.title }}</div>
               </a>
             </li>
           </ul>
@@ -122,7 +122,6 @@ export default {
       )
         .then((response) => response.json())
         .then((result) => {
-          console.log(result);
           videos.value = result.items;
           search.value = "";
         })

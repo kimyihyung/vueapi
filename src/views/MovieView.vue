@@ -1,11 +1,11 @@
 <template>
   <div>
     <HeaderCont />
-    <TitleCont name1="movie" name2="reperence api" />
+    <TitleCont name1="movie" name2="reference api" />
     <section class="cont__refer">
       <div class="movie__inner">
         <div class="movie__slider">
-          <div className="popular__inner">
+          <div class="popular__inner">
             <div class="container">
               <h2>Popular Ranking</h2>
               <swiper
@@ -40,8 +40,8 @@
                         :alt="`${slider.title}`"
                       />
                       <em>
-                        <span className="ranking">{{ index + 1 }}</span>
-                        <span className="title">{{ slider.title }}</span>
+                        <span class="ranking">{{ index + 1 }}</span>
+                        <span class="title">{{ slider.title }}</span>
                       </em>
                     </a>
                   </li>
@@ -50,8 +50,8 @@
             </div>
           </div>
         </div>
-        <div className="movie__search">
-          <div className="container">
+        <div class="movie__search">
+          <div class="container">
             <h2>검색하기</h2>
             <form @submit.prevent="SearchMovies()">
               <input
@@ -75,8 +75,8 @@
                       :alt="movie.title"
                     />
                     <em>
-                      <span className="title">{{ movie.title }}</span>
-                      <span className="star">{{ movie.vote_average }}</span>
+                      <span class="title">{{ movie.title }}</span>
+                      <span class="star">{{ movie.vote_average }}</span>
                     </em>
                   </a>
                 </li>

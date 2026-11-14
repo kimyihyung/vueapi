@@ -1,7 +1,7 @@
 <template>
   <div>
     <HeaderCont />
-    <TitleCont name1="unsplash" name2="reperence api" />
+    <TitleCont name1="unsplash" name2="reference api" />
     <section class="cont__refer">
       <div class="container">
         <div class="unsplash__inner">
@@ -27,8 +27,8 @@
               </swiper>
             </div>
           </div>
-          <div className="unsplash__search">
-            <div className="container">
+          <div class="unsplash__search">
+            <div class="container">
               <h2>검색하기</h2>
               <form @submit.prevent="SearchSplashes()">
                 <input
@@ -41,7 +41,7 @@
               </form>
             </div>
           </div>
-          <div className="unsplash__btn"></div>
+          <div class="unsplash__btn"></div>
           <div class="unsplash__images">
             <ul>
               <li v-for="splash in splashes" :key="splash.id">

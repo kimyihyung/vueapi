@@ -3,26 +3,20 @@
     <div class="footer__inner">
       <div>
         <h3>email</h3>
-        <a href="https://opyeb.com/contact/">kimlh3743@gmail</a>
+        <a href="https://opyeb.com/contact/">https://opyeb.com/contact/</a>
       </div>
       <div>
-        <h3>kakao</h3>
-        <a href="/">YH</a>
+        <h3>github</h3>
+        <a href="https://github.com/kimyihyung" target="_blank" rel="noreferrer">YH</a>
       </div>
       <div>
-        <h3>social</h3>
+        <h3>blog</h3>
         <ul>
           <li>
-            <a href="/">youtube</a>
+            <a href="https://yhcode.tistory.com" target="_blank" rel="noreferrer">tistory</a>
           </li>
           <li>
-            <a href="/">instagram</a>
-          </li>
-          <li>
-            <a href="/">github</a>
-          </li>
-          <li>
-            <a href="/">blog</a>
+            <a href="https://kimyihyung.github.io/coding/" target="_blank" rel="noreferrer">coding</a>
           </li>
         </ul>
       </div>

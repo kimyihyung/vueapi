@@ -2,7 +2,7 @@
   <div>
     <HeaderCont />
     <section class="main__cont">
-      <div className="container">
+      <div class="container">
         <div class="main__inner">
           <div v-for="title in titles" v-bind:key="title.text">
             {{ title.text }}

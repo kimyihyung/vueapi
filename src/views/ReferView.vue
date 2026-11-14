@@ -2,17 +2,17 @@
   <div>
     <HeaderCont />
     <TitleCont name1="reference" name2="api" />
-    <section className="cont__refer">
-      <div className="container">
-        <div className="refer__inner">
+    <section class="cont__refer">
+      <div class="container">
+        <div class="refer__inner">
           <h2>CSS</h2>
-          <ul className="refer__list">
+          <ul class="refer__list">
             <li v-for="refer in refers" :key="refer.title">
               <a href="#">
-                <span className="num">{{ refer.num }}</span>
-                <span className="name">{{ refer.name }}</span>
-                <span className="desc">{{ refer.desc }}</span>
-                <span className="star">{{ refer.descStar }}</span></a
+                <span class="num">{{ refer.num }}</span>
+                <span class="name">{{ refer.name }}</span>
+                <span class="desc">{{ refer.desc }}</span>
+                <span class="star">{{ refer.descStar }}</span></a
               >
             </li>
           </ul>
