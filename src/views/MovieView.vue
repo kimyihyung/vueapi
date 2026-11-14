@@ -117,7 +117,7 @@ export default {
     const search = ref("marvel");
     const SearchMovies = async () => {
       await fetch(
-        `https://api.themoviedb.org/3/search/movie?api_key=REMOVED_EXPOSED_KEY&query=${search.value}`
+        `https://api.themoviedb.org/3/search/movie?api_key=${process.env.VUE_APP_TMDB_API_KEY || ""}&query=${search.value}`
       )
         .then((response) => response.json())
         // .then((result) => console.log(result.results))
@@ -130,7 +130,7 @@ export default {
     SearchMovies();
     const TopMovies = () => {
       fetch(
-        `https://api.themoviedb.org/3/movie/popular?api_key=REMOVED_EXPOSED_KEY&language=ko-KR`
+        `https://api.themoviedb.org/3/movie/popular?api_key=${process.env.VUE_APP_TMDB_API_KEY || ""}&language=ko-KR`
       )
         .then((response) => response.json())
         .then((result) => (sliders.value = result.results))

@@ -111,7 +111,7 @@ export default {
 
     const SearchYoutubes = (e) => {
       fetch(
-        `https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=${search.value}&key=REMOVED_EXPOSED_KEY&maxResults=30&type=video`
+        `https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=${search.value}&key=${process.env.VUE_APP_YOUTUBE_API_KEY || ""}&maxResults=30&type=video`
       )
         .then((response) => response.json())
         .then((result) => {
@@ -126,7 +126,7 @@ export default {
 
     const RandomYoutubes = () => {
       fetch(
-        "https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=palantir&key=REMOVED_EXPOSED_KEY&maxResults=30&type=video"
+        `https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=palantir&key=${process.env.VUE_APP_YOUTUBE_API_KEY || ""}&maxResults=30&type=video`
       )
         .then((response) => response.json())
         .then((result) => (randoms.value = result.items))

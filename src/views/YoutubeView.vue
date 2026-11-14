@@ -118,7 +118,7 @@ export default {
     // 유튜브 검색
     const YoutubeConts = async () => {
       await fetch(
-        `https://youtube.googleapis.com/youtube/v3/search?key=REMOVED_EXPOSED_KEY&maxResults=28&q=${search.value}&type=video&part=snippet`
+        `https://youtube.googleapis.com/youtube/v3/search?key=${process.env.VUE_APP_YOUTUBE_API_KEY || ""}&maxResults=28&q=${search.value}&type=video&part=snippet`
       )
         .then((response) => response.json())
         .then((result) => {
@@ -132,7 +132,7 @@ export default {
     // 유튜브 컨텐츠
     const SliderVideos = () => {
       fetch(
-        `https://youtube.googleapis.com/youtube/v3/search?key=REMOVED_EXPOSED_KEY&maxResults=10&q=palantir&type=video&part=snippet`
+        `https://youtube.googleapis.com/youtube/v3/search?key=${process.env.VUE_APP_YOUTUBE_API_KEY || ""}&maxResults=10&q=palantir&type=video&part=snippet`
       )
         .then((response) => response.json())
         .then((result) => (sliders.value = result.items))

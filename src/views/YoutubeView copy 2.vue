@@ -135,7 +135,7 @@ export default {
     };
     const SearchYoutube = () => {
       fetch(
-        `https://www.googleapis.com/youtube/v3/search?key=REMOVED_EXPOSED_KEY&q=${search.value}&part=snippet&maxResults=30&type=video`
+        `https://www.googleapis.com/youtube/v3/search?key=${process.env.VUE_APP_YOUTUBE_API_KEY || ""}&q=${search.value}&part=snippet&maxResults=30&type=video`
       )
         .then((response) => response.json())
         // .then((result) => console.log(result.items))
@@ -147,7 +147,7 @@ export default {
     };
     const SliderYoutube = () => {
       fetch(
-        "https://www.googleapis.com/youtube/v3/search?key=REMOVED_EXPOSED_KEY&q=이바다&part=snippet&maxResults=10&type=video"
+        `https://www.googleapis.com/youtube/v3/search?key=${process.env.VUE_APP_YOUTUBE_API_KEY || ""}&q=이바다&part=snippet&maxResults=10&type=video`
       )
         .then((response) => response.json())
         // .then((result) => console.log(result.items))
